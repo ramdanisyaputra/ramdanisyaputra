@@ -19,7 +19,7 @@ Most client code is private, so [QRasa](https://github.com/ramdanisyaputra/qrasa
 
 ## What I work with
 
-| | |
+| Area | Tools |
 |---|---|
 | **Backend** | Laravel, PHP, Python, FastAPI, Go, Rust |
 | **Frontend** | React, TypeScript, Svelte, Inertia, Tailwind CSS |
